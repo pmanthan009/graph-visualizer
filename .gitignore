@@ -1,0 +1,15 @@
+# Java / IntelliJ / VS Code
+*.class
+*.log
+*.jar
+*.war
+*.ear
+out/
+target/
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
